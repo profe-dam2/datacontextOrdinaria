@@ -1,0 +1,31 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:viewModels="clr-namespace:examen2025.ViewModels"
+             mc:Ignorable="d"
+             d:DesignWidth="400"
+             d:DesignHeight="150"
+             Width="400"
+             Height="150"
+             x:DataType="viewModels:HomeViewModel"
+             x:Class="examen2025.Views.Dialogs.ValidacionDialog">
+    <Design.DataContext>
+        <viewModels:HomeViewModel />
+    </Design.DataContext>
+    <Grid>
+        <StackPanel VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    Spacing="10">
+            <TextBlock
+                       TextWrapping="Wrap"
+                       HorizontalAlignment="Center"
+                       FontWeight="Black"
+                       Foreground="ForestGreen"
+                       FontSize="20" />
+            <Button Content="ACEPTAR"
+                    Width="120"
+                    Background="DarkGreen" Foreground="WhiteSmoke" />
+        </StackPanel>
+    </Grid>
+</UserControl>

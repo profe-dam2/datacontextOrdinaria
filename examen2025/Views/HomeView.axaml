@@ -1,0 +1,327 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:dialogHostAvalonia="clr-namespace:DialogHostAvalonia;assembly=DialogHost.Avalonia"
+             xmlns:viewModels="clr-namespace:examen2025.ViewModels"
+             xmlns:p1="clr-namespace:Material.Styles.Assists;assembly=Material.Styles"
+             mc:Ignorable="d"
+             d:DesignWidth="850"
+             x:DataType="viewModels:HomeViewModel"
+             d:DesignHeight="900"
+             x:Class="examen2025.Views.HomeView">
+    <Design.DataContext>
+        <viewModels:HomeViewModel />
+    </Design.DataContext>
+
+
+    <Grid ColumnDefinitions="*,*"
+          ShowGridLines="False">
+        <dialogHostAvalonia:DialogHost ZIndex="3"
+                                       Grid.ColumnSpan="2"
+                                       Identifier="MonumentosDialog">
+            <dialogHostAvalonia:DialogHost.DialogContent />
+        </dialogHostAvalonia:DialogHost>
+
+        <dialogHostAvalonia:DialogHost ZIndex="3"
+                                       Grid.ColumnSpan="2"
+                                       Identifier="ValidacionDialog">
+            <dialogHostAvalonia:DialogHost.DialogContent />
+        </dialogHostAvalonia:DialogHost>
+
+        <TabControl>
+            <TabControl.Items>
+                <TabItem Header="Monumento">
+                    <Grid HorizontalAlignment="Center"
+                          Background="Green">
+                        <StackPanel HorizontalAlignment="Center"
+                                    VerticalAlignment="Center">
+                            <TextBlock Text="TURISMO"
+                                       Foreground="WhiteSmoke"
+                                       FontSize="58"
+                                       FontStretch="Expanded"
+                                       Margin="20"
+                                       HorizontalAlignment="Center" />
+                            <Image Source="avares://examen2025/Assets/escudo.png"
+                                   Width="200"
+                                   Height="200" />
+
+                            <TextBlock Text="MONUMENTOS"
+                                       Foreground="WhiteSmoke"
+                                       FontSize="58"
+                                       FontStretch="Expanded"
+                                       Margin="20"
+                                       HorizontalAlignment="Center" />
+                            <TextBlock Text="Dinos que monumento quieres visitar"
+                                       HorizontalAlignment="Center"
+                                       FontStretch="ExtraExpanded"
+                                       FontWeight="ExtraLight"
+                                       Foreground="WhiteSmoke"
+                                       FontSize="18"
+                                       FontStyle="Italic" />
+                            <Button Content="Pulsa para seleccionar uno"
+                                    Foreground="DarkGreen"
+                                    CornerRadius="20"
+                                    Background="GreenYellow"
+                                    Margin="20"
+                                    FontSize="25" />
+
+                            <Button Content="SIGUIENTE"
+                                    FontSize="20"
+                                    Width="200"
+                                    Classes="BotonAnimado"
+                                    Foreground="WhiteSmoke"
+                                    Background="DarkGreen" />
+                        </StackPanel>
+                    </Grid>
+
+                </TabItem>
+                <TabItem Header="Personas">
+                    <Grid HorizontalAlignment="Center">
+
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="Nº VISITANTES"
+                                       Foreground="DarkGreen"
+                                       FontSize="50"
+                                       FontStretch="Expanded"
+                                       Margin="20"
+                                       HorizontalAlignment="Center" />
+                            <TextBlock Text="¿Cuantas personas realizareis la visita?"
+                                       Foreground="ForestGreen"
+                                       HorizontalAlignment="Center"
+                                       Margin="0,5,0,0"
+                                       FontStretch="UltraExpanded"
+                                       FontStyle="Normal"
+                                       FontWeight="Black"
+                                       FontSize="15" />
+                            <ComboBox>
+                               
+                            </ComboBox>
+                            <Button Content="SIGUIENTE"
+                                    FontSize="20"
+                                    Width="200"
+                                    Margin="10"
+                                    Classes="BotonAnimado"
+                                    Foreground="WhiteSmoke"
+                                    Background="DarkGreen" />
+                        </StackPanel>
+
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Contacto">
+                    <Grid HorizontalAlignment="Center">
+
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="FINALIZAR REGISTRO"
+                                       TextWrapping="Wrap"
+                                       TextAlignment="Center"
+                                       Foreground="DarkGreen"
+                                       FontSize="50"
+                                       FontStretch="Expanded"
+                                       Margin="20"
+                                       HorizontalAlignment="Center" />
+                            <TextBlock Text="Indicanos que fecha te viene bien"
+                                       Foreground="ForestGreen"
+                                       HorizontalAlignment="Center"
+                                       Margin="0,5,0,0"
+                                       FontStretch="UltraExpanded"
+                                       FontStyle="Normal"
+                                       FontWeight="Black"
+                                       FontSize="15" />
+                            <DatePicker>
+                            </DatePicker>
+
+                            <TextBox UseFloatingWatermark="True"
+                                     Classes="outline"
+                                     Theme="{StaticResource OutlineTextBox}"
+                                     p1:TextFieldAssist.Label="Nombre">
+                            </TextBox>
+
+                            <TextBox UseFloatingWatermark="True"
+                                     Classes="outline"
+                                     Theme="{StaticResource OutlineTextBox}"
+                                     p1:TextFieldAssist.Label="Teléfono">
+                            </TextBox>
+
+                            <Button Content="FINALIZAR"
+                                    FontSize="20"
+                                    Width="200"
+                                    Background="DarkGreen" Foreground="WhiteSmoke"
+                                    Margin="10"
+                                    Classes="BotonAnimado" />
+                        </StackPanel>
+
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Reserva">
+                    <Grid HorizontalAlignment="Stretch"
+                          Background="DarkGreen">
+
+                        <StackPanel VerticalAlignment="Center"
+                                    HorizontalAlignment="Center">
+                            <TextBlock Text="TURISMO"
+                                       Foreground="WhiteSmoke"
+                                       FontSize="58"
+                                       FontStretch="Expanded"
+                                       Margin="20"
+                                       HorizontalAlignment="Center" />
+                            <Image Source="avares://examen2025/Assets/escudo.png"
+                                   Width="200"
+                                   Height="200" />
+
+                            <TextBlock Text="RESERVA"
+                                       TextWrapping="Wrap"
+                                       TextAlignment="Center"
+                                       Foreground="WhiteSmoke"
+                                       FontSize="50"
+                                       FontStretch="Expanded"
+                                       Margin="20"
+                                       HorizontalAlignment="Center" />
+                            <TextBlock Text="¿Todo listo para la experiencia?"
+                                       Foreground="WhiteSmoke"
+                                       HorizontalAlignment="Center"
+                                       Margin="0,5,0,0"
+                                       FontStretch="UltraExpanded"
+                                       FontStyle="Normal"
+                                       FontWeight="Black"
+                                       FontSize="15" />
+
+                            <Button Content="RESERVA YA!"
+                                    FontSize="20"
+                                    Foreground="DarkGreen"
+                                    Width="200"
+                                    Background="WhiteSmoke"
+                                    Margin="30"
+                                    Classes="BotonAnimado" />
+                        </StackPanel>
+                    </Grid>
+                </TabItem>
+            </TabControl.Items>
+        </TabControl>
+        <StackPanel Grid.Column="1">
+            <TextBlock Text="VISITA"
+                       Foreground="DarkGreen"
+                       FontSize="58"
+                       FontStretch="Expanded"
+                       FontWeight="Black"
+                       Margin="20"
+                       HorizontalAlignment="Center" />
+            <TextBlock
+                Text="Configura tu aventura desde el panel izquierdo. Aquí verás el resumen de tu configuración personalizada"
+                Foreground="ForestGreen"
+                TextWrapping="Wrap"
+                TextAlignment="Center"
+                HorizontalAlignment="Center"
+                Margin="0,5,0,0"
+                FontStretch="UltraExpanded"
+                FontStyle="Normal"
+                FontWeight="UltraLight"
+                FontSize="15" />
+
+            <!-- RESUMEN MONUMENTOS -->
+            <StackPanel Margin="10">
+                <TextBlock Text="Monumentos y lugares de interés"
+                           Foreground="ForestGreen"
+                           HorizontalAlignment="Center"
+                           Margin="0,5,0,0"
+                           FontStretch="UltraExpanded"
+                           FontStyle="Normal"
+                           FontWeight="Black"
+                           FontSize="18" />
+                <ListBox HorizontalAlignment="Center"
+                         BorderBrush="DarkGreen"
+                         CornerRadius="20"
+                         BorderThickness="1"
+                         Margin="10"
+                         Padding="10"
+                         Height="130"
+                         Width="300">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Vertical" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="0,4"
+                                        Background="AliceBlue"
+                                        Orientation="Horizontal">
+                                <Image Width="25"
+                                       Height="25"
+                                       Margin="2"/>
+                                <TextBlock Foreground="Black"
+                                           FontWeight="Bold"
+                                           FontSize="14"
+                                           HorizontalAlignment="Center"
+                                           VerticalAlignment="Center"
+                                           TextWrapping="Wrap" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ListBox>
+                <Button Content="MODIFICAR"
+                        Width="200"
+                        Background="Green"
+                        Foreground="WhiteSmoke" />
+            </StackPanel>
+
+
+            <!-- PERSONAS SELECCIONADAS -->
+            <StackPanel Margin="20">
+                <TextBlock Text="Personas que realizarán la visita"
+                           Foreground="ForestGreen"
+                           HorizontalAlignment="Center"
+                           Margin="0,5,0,0"
+                           FontStretch="UltraExpanded"
+                           FontStyle="Normal"
+                           FontWeight="Black"
+                           FontSize="18" />
+                <ComboBox />
+                <StackPanel Orientation="Horizontal"
+                            HorizontalAlignment="Center"
+                            Spacing="10"
+                            Margin="10">
+                    <Button Content="ACEPTAR"
+                            Width="150" Foreground="WhiteSmoke"
+                            Background="Blue" />
+                    <Button Content="MODIFICAR"
+                            Width="150"
+                            Foreground="WhiteSmoke"
+                            Background="Green" />
+                </StackPanel>
+
+
+            </StackPanel>
+
+
+            <!-- DATOS DE CONTACTO Y FECHA -->
+            <StackPanel Spacing="10"
+                        Margin="10">
+                <!-- <StackPanel IsVisible="True" Spacing="10" Margin="10"> -->
+                <TextBlock Text="Fecha y datos de contacto"
+                           Foreground="ForestGreen"
+                           HorizontalAlignment="Center"
+                           Margin="0,5,0,0"
+                           FontStretch="UltraExpanded"
+                           FontStyle="Normal"
+                           FontWeight="Black"
+                           FontSize="18" />
+                <TextBlock HorizontalAlignment="Center"
+                           Text="Fecha"
+                           Foreground="Green" />
+                <DatePicker Foreground="Green" />
+                <TextBlock HorizontalAlignment="Center"
+                           Text="Nombre"
+                           Foreground="Green" />
+                <TextBlock HorizontalAlignment="Center"/>
+                <TextBlock HorizontalAlignment="Center"
+                           Text="Teléfono"
+                           Foreground="Green" />
+                <TextBlock HorizontalAlignment="Center"/>
+
+            </StackPanel>
+
+        </StackPanel>
+    </Grid>
+
+</UserControl>
